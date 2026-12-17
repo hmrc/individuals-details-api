@@ -4,8 +4,8 @@ object AppDependencies {
   val hmrc = "uk.gov.hmrc"
   val playVersion = "play-30"
   val hmrcMongo = s"$hmrc.mongo"
-  val hmrcMongoVersion = "2.14.0"
-  val hmrcBootstrapVersion = "10.7.0"
+  val hmrcMongoVersion = "2.15.0"
+  val hmrcBootstrapVersion = "10.10.0"
 
   val compile: Seq[ModuleID] = Seq(
     hmrc      %% s"bootstrap-backend-$playVersion" % hmrcBootstrapVersion,

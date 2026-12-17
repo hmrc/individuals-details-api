@@ -16,7 +16,7 @@
 
 package unit.uk.gov.hmrc.individualsdetailsapi.controllers
 
-import org.mockito.ArgumentMatchers.{any, refEq, eq as eqTo}
+import org.mockito.ArgumentMatchers.{any, eq as eqTo, refEq}
 import org.mockito.Mockito.{times, verify, verifyNoInteractions, when}
 import org.scalatestplus.mockito.MockitoSugar
 import play.api.libs.json.Json
@@ -94,7 +94,7 @@ class AddressesControllerSpec extends SpecBase with MockitoSugar {
   }
 
   trait LocalFixture extends Fixture {
-   implicit val envLocal: Environment = Environment.simple(mode = Mode.Dev)
+    implicit val envLocal: Environment = Environment.simple(mode = Mode.Dev)
     val addressesController =
       new AddressesController(
         mockAuthConnector,
@@ -116,7 +116,6 @@ class AddressesControllerSpec extends SpecBase with MockitoSugar {
         mockAuditHelper
       )(using ec, appConfig, env)
   }
-
 
   "AddressesController" when {
 
